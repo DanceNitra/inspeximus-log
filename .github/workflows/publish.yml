@@ -92,21 +92,37 @@ jobs:
       # and the API answered "Found 0 artifact(s)". The run went red although every verification
       # step had passed and the artifact existed. This step waits until the API reports exactly one
       # artifact. Two is also fatal to the deploy, so it fails fast and says why.
-      - name: The artifact is visible to the deploy API
+      - name: The artifact is visible to the deploy API, and stays visible
         env:
           GH_TOKEN: ${{ github.token }}
+        # One sighting is not enough. On 2026-11-28 this step saw the artifact on its second
+        # attempt and exited; actions/deploy-pages@v4 then read 0 artifacts 0.4 seconds later and
+        # the publish failed. The listing is served by replicas that lag, so visibility flickers.
+        # Three consecutive sightings cost a few seconds and make a lagging replica far less likely
+        # to be the one the deploy reads. It cannot rule it out: GitHub gives no read-your-writes
+        # guarantee on this listing, and the 17/47 cron still heals a publish that fails.
         run: |
-          for i in $(seq 1 30); do
+          need=3
+          seen=0
+          for i in $(seq 1 40); do
             n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages"                   --jq '[.artifacts[] | select(.expired == false)] | length')
-            echo "attempt $i: $n artifact(s)"
-            if [ "$n" -eq 1 ]; then exit 0; fi
+            case "$n" in
+              ''|*[!0-9]*)
+                # An error body used to reach the arithmetic tests, which failed and left the
+                # counter at zero, so an unreachable listing looked the same as an empty one.
+                echo "::error::the artifact listing did not answer with a count: $n"
+                exit 1 ;;
+            esac
             if [ "$n" -gt 1 ]; then
               echo "::error::$n artifacts named github-pages. The deploy accepts exactly one."
               exit 1
             fi
+            if [ "$n" -eq 1 ]; then seen=$((seen + 1)); else seen=0; fi
+            echo "attempt $i: $n artifact(s), $seen of $need consecutive"
+            if [ "$seen" -ge "$need" ]; then exit 0; fi
             sleep 2
           done
-          echo "::error::the uploaded artifact never became visible to the API"
+          echo "::error::the artifact was never visible $need times in a row"
           exit 1
 
       - id: deploy
