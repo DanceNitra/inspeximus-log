@@ -1,12 +1,12 @@
 {
-  "checked_utc": "2026-11-29T05:07:01Z",
-  "entries": 127,
+  "checked_utc": "2026-11-29T10:07:02Z",
+  "entries": 128,
   "entries_without_receipt": 0,
   "kind": "inspeximus.self-verification/1",
   "problems": [],
-  "receipts_verified": 127,
-  "root": "7852381d9f5d2ba7769fad70c296521f8c912253ae03791ad5242cd686b5242d",
+  "receipts_verified": 128,
+  "root": "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2",
   "scope": "The operator checking the operator, over the artifacts this site publishes. It cannot see a history shown to somebody else. Independence comes from the external witness and the Bitcoin anchor, not from this file.",
-  "seconds": 0.199,
+  "seconds": 0.1,
   "verdict": "OK"
 }
