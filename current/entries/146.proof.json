@@ -3,6 +3,7 @@
     "3ed0e5495a24a8c38ee27d2a01b1e91e5d5fa3525e9b19921fbaf92068fc97ec",
     "ea71f0874b01c79e4b6803e75b5a29a7c314dcb68f898c63a14403fcf27b3bbd",
     "9fe855420539525dacf5ead73fa343e4f912205dee52b65b09db2b52460925f1",
+    "04af6a77e42340862d5ec116632d5350ccb94f62414d937220a2e116abdb4c93",
     "4cfcc554fb24e0ebf7eb44f16845cfc1574010b59ec07058030f24e371cec951",
     "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2"
   ],
@@ -11,7 +12,7 @@
   "kind": "inspeximus.inclusion-proof/1",
   "leaf": "entries/146.leaf.json",
   "leaf_hash": "ce66e2cada888a71ff9ad3a526e1adea58eb0afc3c9c3973360a0d3b5e81a6fc",
-  "root": "fd47e6fc3c668e2642827ae3a52bdcf64420dfa8b2229570727b248f982d0dfb",
+  "root": "3ed3071e189508f2893d875a0d3830fa59331033797f4f20c9f0fc983964ade9",
   "scope": "Proves this entry is in the tree whose root is named here. It does not prove the entry is true, and it cannot see a history shown to somebody else: that is what the witness is for.",
-  "tree_size": 152
+  "tree_size": 153
 }
