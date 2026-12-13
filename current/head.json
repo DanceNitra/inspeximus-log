@@ -1,9 +1,9 @@
 {
   "kind": "scitt-transparency-log",
   "n_tombstones": 0,
-  "n_writes": 204,
-  "sth_hash": "392d449e2bc2cd4e6d827d1c7e574224a0e897f0d99b3f37670bd4b28c3ce1eb",
+  "n_writes": 205,
+  "sth_hash": "a0730eea4c116a77101bc95988b526304e45c8df90978b8d1ae6b94a9af470eb",
   "store_id": "scitt:1c109c1a502791ea",
   "tombstones_tip": "",
-  "writes_tip": "a5d64a9d5b92ab09cbb11e48fba8b482f5da9a25134965b40dc991d4d2bdac52"
+  "writes_tip": "8363f19c77c9bfc6ae94681991b1f93631b808def3eeb41234fec08e52705cac"
 }
