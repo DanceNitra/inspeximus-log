@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-22T03:07:02Z",
+  "checked_utc": "2026-12-23T03:07:01Z",
   "entries": 248,
   "entries_without_receipt": 0,
   "kind": "inspeximus.self-verification/1",
@@ -7,6 +7,6 @@
   "receipts_verified": 248,
   "root": "19d9bd0d64a30d29d038e2b5020a82310af413260add58778c3fd0bd3d4c2fef",
   "scope": "The operator checking the operator, over the artifacts this site publishes. It cannot see a history shown to somebody else. Independence comes from the external witness and the Bitcoin anchor, not from this file.",
-  "seconds": 0.192,
+  "seconds": 0.189,
   "verdict": "OK"
 }
