@@ -6,7 +6,7 @@
     "6848a2ae07e7734815fc93902823687ea7717b041bd4e22ac8487bdea08982b1",
     "d7749049e64803dc2c7b6829e6b116ba2745e7243b700288199499d221674d1a",
     "5e2486d170a12aefd82eb3fd158d010acacc2b7a811bba982ce4f4c565b01433",
-    "50f3907e4a349d84619159dc4c2386a72272bac118ffeeb862dc4f03d81a8833",
+    "2182c1457a928604e8cc2a85c4fca1566223ae9f3fa8cd36b9407e825cf796a7",
     "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2"
   ],
   "how": "Hash the leaf file with SHA-256(0x00 || bytes), then fold the audit path in order with SHA-256(0x01 || left || right), RFC 6962. The result must equal `root`, which is the value the signed checkpoint carries.",
@@ -14,7 +14,7 @@
   "kind": "inspeximus.inclusion-proof/1",
   "leaf": "entries/165.leaf.json",
   "leaf_hash": "e2ca53a60887a5ddee40c181ce42a6637d230a8b48d7163c56e9a5195ab941e5",
-  "root": "f07f7839653586477d8450cec707440612823179f6c325bae37692cd59dee58c",
+  "root": "c0c39aa003b86caa1ccac3a544e6cea2b1c4e68266fac4cc8ea58d12b80bceef",
   "scope": "Proves this entry is in the tree whose root is named here. It does not prove the entry is true, and it cannot see a history shown to somebody else: that is what the witness is for.",
-  "tree_size": 253
+  "tree_size": 254
 }
