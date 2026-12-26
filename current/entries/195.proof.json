@@ -5,7 +5,7 @@
     "49f855466f3d2205df3f64ba6c091975dde7c44d84c0b0b8a36a7fa2f7b6b325",
     "38c75d733e61bf9061af5b408afe5dfa0b4a4318608087b9a0eb8a9fc71c7028",
     "93a2341f8ffd1502a68c4423d97760f8e663f97a863c34a3e2eed3b90560b221",
-    "92e6a82d56698eb8b3568e8fdb87dec646f95edcb48e644392475444d11ccd8e",
+    "b631aa990d4dbe6bfcd7acbb5c4a34e5596c924a218b6717b191d83b3ed1f85f",
     "fcb3f8824dbb697c49f2c0660dd453cb6aa4ed86720bacdbc3e7525c1bcee801",
     "d6317a9ea7da5b39e580086cf2f6c18051026fbd5a0dc6b42fd5b1f3a06c24e2"
   ],
@@ -14,7 +14,7 @@
   "kind": "inspeximus.inclusion-proof/1",
   "leaf": "entries/195.leaf.json",
   "leaf_hash": "0d2ffabac4258704e966562437d666ba0b872315825e7cf81c7261e61c23b315",
-  "root": "0492901928fa1d9c75430c834dd848fe0a41f7a05cdf599625a142ba6e54f091",
+  "root": "d3d8c15e025b3bf486ff511118d7801ef321bdf711678348dcf1cb2f6c58a41c",
   "scope": "Proves this entry is in the tree whose root is named here. It does not prove the entry is true, and it cannot see a history shown to somebody else: that is what the witness is for.",
-  "tree_size": 255
+  "tree_size": 256
 }
